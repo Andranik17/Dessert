@@ -1,1 +1,2 @@
-Chocolate cake with nuts
+Chocolate cake with strawberries and nuts
+
